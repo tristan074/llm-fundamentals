@@ -78,6 +78,7 @@ Wiki 主索引。按类别组织所有页面，每次操作后更新。查询时
 - [[src-llm-course-labonne]] — Labonne: LLM 学习路线图
 - [[src-ng-genai-with-llms]] — 吴恩达: Generative AI with LLMs（Coursera, 3 周）
 - [[src-ng-pretraining-llms]] — 吴恩达: Pretraining LLMs（短课程, 1h19m）
+- [[src-3b1b-neural-networks]] — 3Blue1Brown: Neural Networks 系列（9 集），数学可视化入门
 
 ## Comparisons
 
@@ -89,4 +90,4 @@ _（暂无页面）_
 
 ---
 
-**统计**: 50 pages | 34 sources ingested | last updated: 2026-04-08
+**统计**: 51 pages | 35 sources ingested | last updated: 2026-04-08

@@ -2,6 +2,12 @@
 
 操作日志，只追加。每条格式 `## [YYYY-MM-DD] type | title`，可用 `grep "^## \[" log.md` 快速查看。
 
+## [2026-04-08] ingest | 3Blue1Brown Neural Networks 系列（9 集）
+
+抓取 9 集 YouTube 脚本（~33K 词），创建 src-3b1b-neural-networks source-summary。
+系列覆盖：neural network 基础（Ch.1-4）+ Transformer/LLM 深入（Ch.5-8）+ diffusion（番外）。
+数学可视化入门的最佳资源，与 Karpathy（代码）和 Alammar（架构图）形成互补。
+
 ## [2026-04-08] lint | Wiki 健康检查 + 修复
 
 修复 8 个悬空链接：flash-attention, src-flash-attention, batch-normalization, src-dpo, src-llama1, src-switch-transformer + 2 个转义问题。
